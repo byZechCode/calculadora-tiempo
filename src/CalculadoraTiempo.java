@@ -2,9 +2,8 @@ public class CalculadoraTiempo {
 
     // Carlos Guerra: feature/horas-a-minutos
     public int convertirHorasAMinutos(int horas) {
-        // TODO: implementar
-        return 0;
-    }
+    return horas * 60;
+}
 
     // Brayan Ibañez: feature/minutos-a-segundos
     public int convertirMinutosASegundos(int minutos) {
