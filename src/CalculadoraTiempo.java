@@ -8,8 +8,7 @@ public class CalculadoraTiempo {
 
     // Brayan Ibañez: feature/minutos-a-segundos
     public int convertirMinutosASegundos(int minutos) {
-        // TODO: implementar
-        return 0;
+        return minutos * 60;
     }
 
     // Isacc Jaraba: feature/dias-a-horas
