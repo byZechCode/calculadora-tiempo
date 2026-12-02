@@ -41,6 +41,12 @@ public class CalculadoraTiempoCli {
     private void minutosASegundos() {
         System.out.print("Ingrese la cantidad de minutos: ");
         int minutos = Integer.parseInt(scanner.nextLine().trim());
+
+        if (minutos == 0) {
+            System.out.println("No se puede convertir 0 minutos.");
+            return;
+        }
+
         System.out.println(minutos + " minutos equivalen a "
                 + calculadora.convertirMinutosASegundos(minutos) + " segundos.");
     }
