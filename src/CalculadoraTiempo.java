@@ -5,8 +5,8 @@ public class CalculadoraTiempo {
     return horas * 60;
 }
 
-    // Brayan Ibañez: feature/minutos-a-segundos
-    public int convertirMinutosASegundos(int minutos) {
+    // Brayan Ibaez: feature/minutos-a-segundos - mejora: soporta decimales
+    public double convertirMinutosASegundos(double minutos) {
         return minutos * 60;
     }
 

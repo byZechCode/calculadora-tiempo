@@ -15,7 +15,7 @@ public class CalculadoraTiempoCli {
                 case 2 -> minutosASegundos();
                 case 3 -> diasAHoras();
                 case 4 -> sumarMinutos();
-                case 5 -> System.out.println("¡Hasta luego!");
+                case 5 -> System.out.println("Hasta luego!");
                 default -> System.out.println("Opción no válida.");
             }
         } while (opcion != 5);
@@ -33,17 +33,22 @@ public class CalculadoraTiempoCli {
 
     private void horasAMinutos() {
         System.out.print("Ingrese la cantidad de horas: ");
-        int horas = Integer.parseInt(scanner.nextLine().trim());
+        double horas = Double.parseDouble(scanner.nextLine().trim());
         System.out.println(horas + " horas equivalen a "
-                + calculadora.convertirHorasAMinutos(horas) + " minutos.");
+                + calculadora.convertirHorasAMinutos((int) horas) + " minutos.");
     }
 
     private void minutosASegundos() {
         System.out.print("Ingrese la cantidad de minutos: ");
-        int minutos = Integer.parseInt(scanner.nextLine().trim());
+        double minutos = Double.parseDouble(scanner.nextLine().trim());
 
         if (minutos == 0) {
             System.out.println("No se puede convertir 0 minutos.");
+            return;
+        }
+
+        if (minutos < 0) {
+            System.out.println("No se pueden convertir minutos negativos.");
             return;
         }
 
@@ -53,9 +58,9 @@ public class CalculadoraTiempoCli {
 
     private void diasAHoras() {
         System.out.print("Ingrese la cantidad de días: ");
-        int dias = Integer.parseInt(scanner.nextLine().trim());
+        double dias = Double.parseDouble(scanner.nextLine().trim());
         System.out.println(dias + " días equivalen a "
-                + calculadora.convertirDiasAHoras(dias) + " horas.");
+                + calculadora.convertirDiasAHoras((int) dias) + " horas.");
     }
 
     private void sumarMinutos() {
