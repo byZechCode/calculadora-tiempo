@@ -10,11 +10,10 @@ public class CalculadoraTiempo {
         return minutos * 60;
     }
 
-    // Isacc Jaraba: feature/dias-a-horas
+    // Isaac Jaraba: feature/dias-a-horas
     public int convertirDiasAHoras(int dias) {
-        // TODO: implementar
-        return 0;
-    }
+    return dias * 24;
+}
 
     // Sayi Perez: feature/sumar-minutos
     // Recibe la hora inicial en formato "HH:mm" y retorna la nueva hora en "HH:mm"
@@ -22,4 +21,5 @@ public class CalculadoraTiempo {
         // TODO: implementar
         return "";
     }
+
 }

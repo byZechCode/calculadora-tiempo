@@ -25,7 +25,7 @@ public class CalculadoraTiempoCli {
         System.out.println("\n=== Calculadora de Tiempo ===");
         System.out.println("1. Convertir horas a minutos");
         System.out.println("2. Convertir minutos a segundos");
-        System.out.println("3. Convertir días a horas");
+        System.out.println("3. Convertir dias a horas");
         System.out.println("4. Sumar minutos a una hora");
         System.out.println("5. Salir");
         System.out.print("Seleccione una opción: ");
