@@ -52,4 +52,4 @@ compañero, se mezcló en `main` y su rama remota fue eliminada.
 - PR #1 (horas a minutos): https://github.com/byZechCode/calculadora-tiempo/pull/1
 - PR #2 (minutos a segundos): https://github.com/byZechCode/calculadora-tiempo/pull/2
 - PR #3 (días a horas): https://github.com/byZechCode/calculadora-tiempo/pull/4
-- PR #4 (sumar minutos): https://github.com/byZechCode/calculadora-tiempo/pull/5
+- PR #4 (sumar minutos): https://github.com/byZechCode/calculadora-tiempo/pull/6
